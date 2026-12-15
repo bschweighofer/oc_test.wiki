@@ -16,9 +16,9 @@ The first project phase focused on establishing the technical foundations for th
 
 Key achievements include:
 
-- **Development of the openCost Exchange Format:** A standardized metadata schema for recording and exchanging publication costs, including article processing charges (APCs), costs associated with transformative agreements, and additional publication-related charges.
-- **Implementation of an OAI-PMH interface:** Enabling the automated harvesting and querying of publication cost data by external services, such as aggregators and research funders.
-- **Extension of the Electronic Journals Library (EZB):** Integration of functions for displaying expected Open Access publication costs and information on available funding options.
+- Development of a **standardized metadata schema** for recording and exchanging publication cost data.
+- Implementation of an **open interface** for harvesting and querying publication cost data.
+- **Extension of the Electronic Journals Library (EZB)** with functions for displaying Open Access publication costs and and information on available funding options
 
 ### Second Project Phase (2025–2028): Development Priorities
 
@@ -26,9 +26,9 @@ During its second project phase, openCost aims to further develop its existing i
 
 The main development priorities are:
 
-- **Expansion of the openCost Exchange Format:** Extending the format to support additional publication types, such as books and conference proceedings, and further cost types, including those associated with Diamond Open Access. Development of an openCost validator and extension of OLAP server interfaces to support data analysis in external systems.
-- **Development of the openCost Internal Format:** Creating a generic format to support institutions in implementing comprehensive local publication cost monitoring and information budgets.
-- **Extension of the Electronic Journals Library (EZB):** Integration of information on Open Access agreements and development of a dashboard for evaluating Open Access business models and contracts using aggregated data from various sources.
+- **Expansion of the openCost exchange format** to include further publication types and cost types, and development of an openCost validator.
+- **Development of the openCost internal format** to support institutional cost monitoring and information budgets.
+- **Extension of the Electronic Journals Library (EZB)** with information on Open Access agreements and a dashboard for evaluating Open Access business models and contracts.
 
 These developments aim to further improve the interoperability, accessibility, and usability of publication cost data and support institutions in making informed financial decisions.
 
