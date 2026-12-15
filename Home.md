@@ -2,7 +2,7 @@
 
 ## Welcome to the openCost Wiki!
 
-The **openCost project** aims to improve transparency in scholarly publishing costs by developing a technical infrastructure for the standardized recording, exchange, and open provision of publication cost data.
+The **openCost project** aims to improve cost transparency transparency in scholarly publishing by developing a technical infrastructure for the standardized recording, exchange, and open provision of publication cost data.
 
 By enabling institutions to share information on publication costs in a structured and machine-readable format, openCost contributes to greater cost transparency at institutional, national, and international levels.
 
@@ -30,7 +30,7 @@ The main development priorities are:
 - **Development of the openCost internal format** to support institutional cost monitoring and information budgets.
 - **Extension of the Electronic Journals Library (EZB)** with information on Open Access agreements and a dashboard for evaluating Open Access business models and contracts.
 
-These developments aim to further improve the interoperability, accessibility, and usability of publication cost data and support institutions in making informed financial decisions.
+These developments aim to further improve cost transparency at national and international levels and support institutions in making informed financial decisions and managing their Open Access strategies.
 
 ## About This Wiki
 
