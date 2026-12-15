@@ -2,9 +2,9 @@
 
 ## Welcome to the openCost Wiki!
 
-The **openCost project** aims to improve cost transparency transparency in scholarly publishing by developing a technical infrastructure for the standardized recording, exchange, and open provision of publication cost data.
+The **openCost project** aims to improve cost transparency in scholarly publishing at institutional, national, and international levels by developing a technical infrastructure for the standardized recording, exchange, and open provision of publication cost data.
 
-By enabling institutions to share information on publication costs in a structured and machine-readable format, openCost contributes to greater cost transparency at institutional, national, and international levels.
+By enabling institutions to share cost data in a structured and machine-readable format, openCost ensures that the data adheres to the **FAIR principles** (Findable, Accessible, Interoperable, Reusable), facilitating its exchange and reuse across different systems and services.
 
 For further information about the project, please visit the [openCost project website](https://www.opencost.de/).
 
