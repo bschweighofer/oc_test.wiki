@@ -1,4 +1,3 @@
-bash -lc cat > /mnt/data/Home.md <<'EOF'
 # openCost Documentation
 
 ## Welcome to the openCost Wiki!
@@ -48,7 +47,4 @@ Questions, feedback, and contributions are welcome!
 For information on how to get involved or contact the project team, please refer to the **Contributing & Contact** section.
 
 ---
-
-EOF
-ls -l /mnt/data/Home.md
 
