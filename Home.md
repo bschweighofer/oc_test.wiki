@@ -34,7 +34,7 @@ These developments aim to further improve cost transparency in scholarly publish
 
 ## About This Wiki
 
-This wiki serves as the central documentation resource for the openCost exchange Format and related technical components.
+This wiki serves as the central documentation resource for the openCost exchange format and related technical components.
 
 It provides both introductory information for users who are new to openCost and detailed technical documentation for developers and institutions interested in implementing the format.
 
