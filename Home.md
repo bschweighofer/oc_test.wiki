@@ -30,7 +30,7 @@ The main development priorities are:
 - Development of an **openCost internal format** to support institutional cost monitoring and information budgets.
 - **Extension of the Electronic Journals Library (EZB)** with information on Open Access agreements and a dashboard for evaluating Open Access business models and contracts.
 
-These developments aim to further improve cost transparency at national and international levels and support institutions in making informed financial decisions and managing their Open Access strategies.
+These developments aim to further improve cost transparency in scholarly publishing and support institutions in making informed financial decisions and managing their Open Access strategies.
 
 ## About This Wiki
 
