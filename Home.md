@@ -27,7 +27,7 @@ During its second project phase, openCost aims to further develop its existing i
 The main development priorities are:
 
 - **Expansion of the openCost exchange format** to include further publication types and cost types, and development of an openCost validator.
-- **Development of the openCost internal format** to support institutional cost monitoring and information budgets.
+- Development of an **openCost internal format** to support institutional cost monitoring and information budgets.
 - **Extension of the Electronic Journals Library (EZB)** with information on Open Access agreements and a dashboard for evaluating Open Access business models and contracts.
 
 These developments aim to further improve cost transparency at national and international levels and support institutions in making informed financial decisions and managing their Open Access strategies.
